@@ -1,0 +1,11 @@
+{
+  "name": "點選溝通板 · TapChoice HK",
+  "short_name": "點選溝通板",
+  "description": "Hong Kong Cantonese AAC multiple-choice communication board for iPad",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F7FB",
+  "theme_color": "#3B6EF6",
+  "lang": "zh-HK",
+  "orientation": "any"
+}
